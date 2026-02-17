@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shubham Shisode - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Shubham Dilip Shisode</h1>
+    <p>Software Developer | Compiler Enthusiast</p>
+    <a href="https://www.linkedin.com/in/shubham-dilip-shisode-b3527a343/overlay/contact-info/" target="_blank">LinkedIn Profile</a>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am passionate about programming, lexical analysis, and compiler design. I enjoy building projects that simplify complex problems.</p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <img src="project1.png" alt="Project 1">
+      <h3>Lexical Analyzer in C++</h3>
+      <p>A tool to detect operators, constants, and identifiers.</p>
+    </div>
+    <div class="project">
+      <img src="project2.png" alt="Project 2">
+      <h3>Java Parser</h3>
+      <p>Educational parser showcasing syntax analysis.</p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>C, C++</li>
+      <li>Java</li>
+      <li>Lexical Analysis & Compiler Design</li>
+    </ul>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: your-email@example.com</p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/shubham-dilip-shisode-b3527a343/overlay/contact-info/">Click Here</a></p>
+  </section>
+</body>
+</html>
